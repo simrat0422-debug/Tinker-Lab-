@@ -1,0 +1,45 @@
+/* style.css */
+
+#Name {
+    font-family: sans-serif;
+    text-align: center;
+    margin: 0;
+    background-color: grey; /* A light background for the page */
+}
+
+/* Styling for the header text box */
+#Skills {
+    background-color: #005A9C; /* A professional dark blue */
+    color: white; /* White text looks better on a dark background */
+    padding: 20px;
+}
+
+.header h1 {
+    margin-bottom: 5px;
+}
+
+.header h2 {
+    margin-top: 5px;
+    font-size: 1em;
+    font-weight: normal;
+}
+
+/* Styling for your profile photo */
+.profile-photo {
+  display: block; /* Necessary for centering */
+  margin: 40px auto; /* 40px space top/bottom, auto left/right to center it */
+  
+  width: 200px;  /* Set a width */
+  height: 200px; /* Set a height */
+  
+  border-radius: 50%; /* This makes it a perfect circle */
+  
+  /* This border will only show up around the actual photo */
+  border: 5px solid white; 
+  
+  /* This adds a nice shadow effect */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+  /* This is important! It ensures your photo fits perfectly without being stretched */
+  object-fit: cover; 
+}

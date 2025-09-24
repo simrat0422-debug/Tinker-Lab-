@@ -1,0 +1,26 @@
+<!DOCTYPE HTML>
+<html>
+<meta charset = "UTF-8">
+<title> My first web page </title>
+</head>
+<body.
+<h1> Welcome to my first web page </h1>
+<p> today i am learning html </p>
+
+<h2> About Me </h2>
+<p> I love learning html </p>
+
+<h3> My Links </h3>
+<a href = "https://sitnagpur.edu.in/"> Visit Example </a>
+
+<h3> My Favourite Image </h3>
+<image src = "https://tse2.mm.bing.net/th/id/OIP.kfb4kbtxuY-gcSGUPNBvJAHaEL?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3.jpg" alt="Sample Image ">
+
+<h3> My to do list </h3>
+<ul> 
+<li> Learn Html</li>
+<li> Practice css </li>
+<li> Build a website </li>
+</ul>
+</body>
+</html>

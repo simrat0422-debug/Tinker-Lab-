@@ -1,0 +1,56 @@
+
+#Name{
+    text-align: center;
+    font-weight: bolder;
+}
+#Skills{
+    text-align: center;
+    font-weight: bolder;
+    text-color:white
+}
+#About{
+    text-align: center ;
+    font-weight: bolder;
+}
+#Skills2{
+    text-align: left ;
+    font-weight: bolder;
+}
+#Contact{
+    font-weight: bolder;
+}
+footer{
+    background-color: blue;
+    text-align: center;
+    font-weight: bolder;
+    padding:15px
+    
+}
+p{
+    font-weight: bolder;
+    
+}
+.profilepic{
+display: block;
+margin: 15px auto 0;
+width: 180px ;
+border-radius: 50%m;
+}
+
+.oval-image {
+      width: 150px;
+      height: 200px;
+      border-radius: 50% / 70%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 30px auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    }
+
+.header-box {
+    background-color: aqua;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;  
+    align-items: center;     
+}

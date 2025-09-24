@@ -1,0 +1,32 @@
+.header-box{
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    background-color: blue;
+    padding: 20px;
+}
+.navigation{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    gap:30px;
+    font-weight: bold;
+    color:white;
+    padding:20px;
+    background-color:grey;
+    
+}
+.conatiner{
+    display:flex;
+    justify-content: space-between;
+    padding:20px;
+}
+.header-left{
+    width:60%:
+}
+.right{
+    width:35%;
+    text-align:center;
+    border-left:2px solid #ddd;
+    padding-left:20px;
+}
